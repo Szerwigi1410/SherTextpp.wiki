@@ -1,4 +1,7 @@
-Welcome to the SherTextpp wiki!
+### Welcome to the SherText++ wiki!
+
+***
+
 
 * New File  - `Ctrl + N`
 * Open File - `Ctrl + O`
